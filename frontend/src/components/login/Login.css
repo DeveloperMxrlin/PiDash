@@ -1,0 +1,194 @@
+/* Layout des Login-Bereichs */
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #f5f7fa;
+  padding: 1rem;
+}
+
+/* Login-Formular */
+.login-form {
+  background: white;
+  padding: 2rem 3rem;
+  border-radius: 10px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+  width: 320px;
+  max-width: 90vw;
+}
+
+.login-form h2 {
+  margin-bottom: 1.5rem;
+  color: #333;
+  text-align: center;
+}
+
+.login-form label {
+  display: block;
+  margin-bottom: 0.3rem;
+  color: #555;
+  font-weight: 600;
+}
+
+.login-form input {
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+  margin-bottom: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  transition: border-color 0.3s;
+}
+
+.login-form input:focus {
+  border-color: #4f46e5;
+  outline: none;
+}
+
+.login-form button {
+  width: 100%;
+  padding: 0.6rem 0;
+  background-color: #4f46e5;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font-weight: 700;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.login-form button:disabled {
+  background-color: #a0c8ff;
+  cursor: not-allowed;
+}
+
+.login-form button:hover:not(:disabled) {
+  background-color: #3730a3;
+}
+
+/* Fehlermeldungen und Hinweise */
+.login-message {
+  margin-top: 1rem;
+  text-align: center;
+  font-weight: 600;
+  color: #555;
+}
+
+/* --- 2FA Eingabefelder Styling --- */
+
+.twofa-popup-wrapper {
+  position: relative;
+  padding: 1.5rem;
+  background: white;
+  border-radius: 8px;
+}
+
+.twofa-close-button {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+  background: transparent;
+  border: none;
+  font-size: 1.5rem;
+  line-height: 1;
+  cursor: pointer;
+  color: #888;
+  transition: color 0.2s;
+}
+
+.twofa-close-button:hover {
+  color: #333;
+}
+
+.twofa-container {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  margin: 1rem 0;
+}
+
+.twofa-input {
+  width: 2.8rem;
+  height: 2.8rem;
+  font-size: 1.5rem;
+  text-align: center;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  transition: border-color 0.3s;
+}
+
+.twofa-input:focus {
+  border-color: #4f46e5;
+  outline: none;
+}
+
+.twofa-submit-button {
+  width: 100%;
+  padding: 0.6rem 0;
+  background-color: #4f46e5;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font-weight: 700;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  margin-top: 0.5rem;
+}
+
+.twofa-submit-button:disabled {
+  background-color: #6159f1;
+  cursor: not-allowed;
+}
+
+.twofa-submit-button:hover:not(:disabled) {
+  background-color: #3730a3;
+}
+
+.twofa-single-container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+
+.twofa-single-input {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  font-size: 1.8rem;
+  text-align: center;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  letter-spacing: 0.4rem;
+  font-family: monospace;
+  transition: border-color 0.3s;
+}
+
+.twofa-single-input:focus {
+  border-color: #6159f1;
+  outline: none;
+}
+
+/* Mobile Optimierungen */
+@media (max-width: 600px) {
+  .login-form {
+    padding: 1rem;
+    width: 75vw;
+  }
+
+  .login-form input {
+    width: 90%;
+  }
+
+  .twofa-input {
+    width: 2.2rem;
+    height: 2.2rem;
+    font-size: 1.2rem;
+  }
+
+  .login-form button,
+  .twofa-submit-button {
+    font-size: 1rem;
+  }
+}

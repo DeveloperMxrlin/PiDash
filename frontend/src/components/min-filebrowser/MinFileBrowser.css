@@ -1,0 +1,80 @@
+.scroll-container {
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding: 10px;
+    white-space: nowrap;
+    scrollbar-width: auto;
+    height: 25vh;
+    align-items: center;
+}
+
+.scroll-container::-webkit-scrollbar {
+    height: 8px;
+}
+
+.scroll-container::-webkit-scrollbar-thumb {
+    background-color: #bbb;
+    border-radius: 6px;
+}
+
+.scroll-container .item {
+    height: 7vw;
+    min-height: 100px;
+    width: 10vw;
+    min-width: 160px;
+    margin: 1vw 2vw;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+    color: #333;
+}
+
+.scroll-container .item .icon {
+    height: 5vw;
+    min-height: 70px;
+    width: 10vw;
+    min-width: 160px;
+}
+
+.scroll-container .item.folder .icon {
+    position: relative;
+    background-color: #b8c0c7;
+    border-radius: 0px 6px 6px 6px;
+    box-shadow: 4px 4px 7px rgba(0, 0, 0, 0.59);
+    color: #333;
+    font-size: 20px;
+}
+
+.scroll-container .item.folder .icon:before {
+    content: '';
+    width: 60%;
+    height: 16px;
+    border-radius: 0 20px 0 0;
+    background-color: #a5aeb6;
+    position: absolute;
+    top: -16px;
+    left: 0px;
+}
+
+.scroll-container .item.file .icon {
+    background: #969696;
+    border-radius: 6px;
+    box-shadow: 4px 4px 7px rgba(0, 0, 0, 0.59);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.scroll-container .item.file .icon .media {
+    height: 90%;
+    width: 95%;
+    border-radius: 6px;
+}
+
+.scroll-container .item .name {
+    margin-top: 10px;
+}

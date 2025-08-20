@@ -1,0 +1,92 @@
+.viewer-page{
+    max-width: 85vw;
+    margin: 5vh auto;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  min-height: 85vh;
+  padding: 1.5vh 2.5vw;
+  max-height: 90vh;
+}
+
+.viewer-head{
+    display: flex;
+    justify-content: space-between;
+  align-items: center;
+}
+
+.viewer-page-seperator{
+    margin: 2vh 0;
+}
+
+.viewer {
+  display: flex;
+  align-items: center;
+  justify-content: center; /* verteilt links/rechts */
+  width: 100%;
+}
+
+.viewer .nav-button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0 1rem;
+}
+
+.viewer .nav-button.left {
+  text-align: right;
+  align-items: flex-end;
+}
+
+.viewer .nav-button.right {
+  text-align: left;
+  align-items: flex-start;
+}
+
+.viewer .nav-button p{
+    color: #555555;
+}
+
+.viewer .nav-button button{
+    width: 2rem;
+    height: 2rem;
+    font-size: 1rem;
+    border: none;
+    background: #e7e7e7;
+    border-radius: 50%;
+    color: #555555;
+  box-shadow: 4px 8px 16px rgba(0,0,0,0.5);
+  transition: 0.6s ease;
+}
+
+.viewer .nav-button button:hover{
+    background: #4f46e5;
+    color: white;
+}
+
+.viewer .content{
+    max-height: 80vh;
+    max-width: 75vw;
+}
+
+@media (max-width: 600px) {
+  .viewer {
+    flex-direction: column; /* statt nebeneinander -> untereinander */
+    align-items: stretch;   /* volle Breite */
+  }
+
+  .viewer .nav-button {
+    flex-direction: row;     /* Buttons und Text nebeneinander */
+    justify-content: space-between;
+    width: 100%;
+    margin: 0.5rem 0;
+  }
+
+  .viewer .nav-button.left,
+  .viewer .nav-button.right {
+    align-items: center;
+    text-align: center;
+  }
+
+  .viewer .content {
+    width: 100%;
+  }
+}

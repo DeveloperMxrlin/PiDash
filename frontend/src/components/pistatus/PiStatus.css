@@ -1,0 +1,100 @@
+.card-wrapper{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+.card{
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  padding: 20px;
+  min-width: 320px;
+  width: 320px;
+  max-width: 90vw;
+  margin: 1rem auto;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+}
+
+.card h3 {
+  font-weight: 700;
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  color: #222;
+}
+
+.storage select {
+  width: 100%;
+  padding: 8px 12px;
+  font-size: 1rem;
+  border-radius: 8px;
+  border: 1.5px solid #ddd;
+  margin-bottom: 20px;
+  transition: border-color 0.3s ease;
+  cursor: pointer;
+}
+
+.storage select:hover,
+.storage select:focus {
+  border-color: #4f46e5; /* z.B. Indigo-600 */
+  outline: none;
+}
+
+.recharts-wrapper {
+  margin: 0 auto;
+  max-width: 250px;
+}
+
+/* Optional: Text in der Mitte des PieCharts */
+.recharts-text {
+  font-weight: 600 !important;
+  fill: #4f46e5; /* Indigo-Farbe */
+  font-size: 1.2rem !important;
+}
+
+.cpu {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.cpu .needlechart {
+  width: 100%;
+  height: 200px;
+  max-width: 200px;
+  margin: 0 auto;
+}
+
+.cpu .temperature{
+    font-size: 20px;
+}
+
+.cpu .thermometer{
+    width: 30px;
+    height: 30px;
+}
+
+.cpu .thermometer .thermo-body {
+  fill: #ffffff; /* Weiß */
+}
+
+.cpu .thermometer .thermo-outline {
+  fill: #58595B; /* Dunkelgrau für Konturen */
+}
+
+.thermometer .thermo-liquid {
+  fill: #4f46e5; /* Rotton für "Flüssigkeit" */
+}
+
+@media (max-width: 480px) {
+  .card-wrapper{
+    flex-direction: column;
+  }
+  .card {
+    max-width: 75vw;
+  }
+  .cpu .needlechart{
+    height: 200px;
+  }
+}

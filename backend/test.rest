@@ -1,0 +1,35 @@
+### Register (POST)
+POST http://localhost:1104/register
+Content-Type: application/json
+
+{
+  "username": "admintest",
+  "password": "test1234"
+}
+
+### Login (POST)
+POST http://localhost:1104/auth/login
+Content-Type: application/json
+
+{
+  "username": "userr",
+  "password": "1234",
+  "token": "443071"
+}
+
+### Get geheime Daten (GET) mit JWT
+GET http://localhost:1104/get
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6InVzZXJyIiwiaWF0IjoxNzUzNjkyNTQ5LCJleHAiOjE3NTM2OTYxNDl9.OTWNxHcJSMCS-Xh02NlgCriCPZ0S_YLoAmrFHnhfvhQ
+
+### Logout (POST)
+POST http://localhost:1104/logout
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6InVzZXIxIiwiaWF0IjoxNzUzNjUzNjU0LCJleHAiOjE3NTM2NTcyNTR9.Tjf81CEgjYg8b_OVV-Tmw8AWzJ3HdYUtRfp8p2p0cLA
+
+###
+
+POST http://localhost:1104/admin/generate-secret
+Content-Type: application/json
+
+{
+  "username": "devmxrlin"
+}

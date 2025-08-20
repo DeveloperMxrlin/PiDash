@@ -1,0 +1,18 @@
+.breadcrumb {
+    font-size: 16px;
+}
+
+.breadcrumb-item {
+    cursor: pointer;
+    text-decoration: none;
+    color: #333;
+}
+
+.breadcrumb-last-item {
+    text-decoration: underline;
+    color: #333;
+}
+
+.breadcrumb-separator {
+    margin: 0 1.5rem;
+}

@@ -1,0 +1,73 @@
+.home {
+    overflow: hidden;
+}
+
+.home .hero {
+    top: 0;
+    height: 25vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.home .hero .left {
+    position: relative;
+    left: 2vw;
+}
+
+.home .hero h2 {
+    color: #111;
+}
+
+.home .hero h1 {
+    margin: 0;
+    padding: 0;
+    font-size: 5rem;
+}
+
+.home .hero .right {
+    position: relative;
+    right: 2vw;
+    text-align: center;
+}
+
+.home .hero .right .logout-button {
+    margin-top: 1vh;
+}
+
+.home .hero .right .settings-wrapper {
+    width: 3.5rem;
+    height: 3.5rem;
+    border: none;
+    border-radius: 50%;
+    /* runder Button */
+    background-color: #4f46e5;
+    /* modernes Indigo */
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    box-shadow: 0 4px 8px rgba(79, 70, 229, 0.3);
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    padding: 0;
+    color: white;
+}
+
+.home .hero .right .settings-wrapper:hover {
+    background-color: #3730a3;
+    /* dunkleres Indigo beim Hover */
+    box-shadow: 0 6px 12px rgba(55, 48, 163, 0.5);
+}
+
+.home .hero .right .settings {
+    text-decoration: none;
+    color: white;
+    width: 2rem;
+    height: 2rem;
+}
+
+@media (max-width: 400px) {
+    .home .hero .left {
+        max-width: 60vw;
+    }
+}

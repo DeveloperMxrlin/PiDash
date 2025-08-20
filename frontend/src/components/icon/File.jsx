@@ -1,0 +1,12 @@
+export default function File({className = ""}){
+    return (
+        <svg
+    xmlns="http://www.w3.org/2000/svg"
+    viewBox="0 0 24 24"
+    className={`file ${className}`}
+  >
+    <path className="file-main" d="M4,19V5c0-1.657,1.343-3,3-3h7l6,6v11c0,1.657-1.343,3-3,3H7C5.343,22,4,20.657,4,19z" />
+    <path className="file-corner" d="M14,6V2l6,6h-4C14.895,8,14,7.105,14,6z" />
+  </svg>
+    );
+}

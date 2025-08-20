@@ -1,0 +1,42 @@
+.popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh; /* nimmt den ganzen Screen ein */
+  background: rgba(0, 0, 0, 0.5); /* dunkler Hintergrund */
+  display: flex;
+  justify-content: center;
+  align-items: flex-start; /* oder center für vertikal zentriert */
+  padding-top: 40px; /* Abstand von oben */
+  z-index: 1000;
+  animation: fadeInSlide 0.4s ease-out forwards;
+}
+
+.popup-content {
+  background-color: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  max-width: 400px;
+  width: 90%;
+  opacity: 0;
+  transform: translateY(-20px);
+  animation: contentIn 0.4s ease-out forwards;
+}
+
+@keyframes fadeInSlide {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes contentIn {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

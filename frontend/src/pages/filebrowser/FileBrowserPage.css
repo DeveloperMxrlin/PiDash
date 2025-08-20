@@ -1,0 +1,209 @@
+.filebrowser-page{
+    max-width: 85vw;
+    margin: 5vh auto;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  min-height: 85vh;
+  padding: 2vh 2.5vw;
+}
+
+.filebrowser-head{
+    display: flex;
+    justify-content: space-between;
+  align-items: center;
+}
+
+.view-toggle {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.view-toggle button {
+  padding: 0.4rem 1rem;
+  border: 1px solid #4f46e5;
+  background: white;
+  color: #4f46e5;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.25s ease;
+  min-width: 60px;
+}
+
+.view-toggle button.active {
+  background-color: #4f46e5;
+  color: white;
+}
+
+.view-toggle button:hover{
+    background-color: #3730a3;  /* dunkleres Indigo beim Hover */
+  color: white;
+}
+
+.filebrowser-page-seperator{
+    margin: 2vh 0;
+}
+
+.filebrowser.grid-view{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.filebrowser.grid-view .item {
+    height: 7vw;
+    min-height: 120px;
+    width: 10vw;
+    min-width: 200px;
+    margin: 1vw 1.5vw;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    color: #333;
+}
+
+.filebrowser.grid-view .item .icon{
+    height: 5vw;
+    min-height: 70px;
+    width: 10vw;
+    min-width: 160px;
+}
+
+.filebrowser.grid-view .item.folder .icon {
+    position: relative;
+    background-color: #b8c0c7;
+    border-radius: 0px 6px 6px 6px;
+    box-shadow: 4px 4px 7px rgba(0, 0, 0, 0.59);
+    color: #333;
+    font-size: 20px;
+}
+
+.filebrowser.grid-view .item.folder .icon:before {
+    content: '';
+    width: 60%;
+    height: 16px;
+    border-radius: 0 20px 0 0;
+    background-color: #a5aeb6;
+    position: absolute;
+    top: -16px;
+    left: 0px;
+}
+
+.filebrowser.grid-view .item.file .icon{
+  background: linear-gradient(#969696, #696969);
+    border-radius: 6px;
+    box-shadow: 4px 4px 7px rgba(0, 0, 0, 0.59);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.filebrowser.grid-view .item.file .icon .media {
+    height: 100%;
+    width: 100%;
+}
+
+.filebrowser.grid-view .item .name {
+    margin-top: 10px;
+}
+
+.filebrowser.list-view{
+    display: flex;
+    flex-direction: column;
+}
+
+.filebrowser.list-view .item{
+    height: 2rem;
+    padding: 0.5rem 1rem;
+    margin: 0.5rem 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  border-radius: 6px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.filebrowser.list-view .item .left{
+    color: #333;
+    display: flex;
+    align-items: center;
+}
+
+.filebrowser.list-view .item .left .file{
+    width: 1.2rem;
+    margin-right: 1rem;
+}
+
+.filebrowser.list-view .item .left .file-main{
+    fill: #b8c0c7;
+}
+
+.filebrowser.list-view .item .left .file-corner{
+    fill: #a5aeb6;
+}
+
+.filebrowser.list-view .item .left .directory{
+    width: 1.2rem;
+    margin-right: 1rem;
+}
+
+.filebrowser.list-view .item .left .directory-foreground{
+    fill: #b8c0c7;
+}
+
+.filebrowser.list-view .item .left .directory-background{
+    fill: #a5aeb6;
+}
+
+.filebrowser.list-view .item .right{
+    color: #a5aeb6;
+    display: flex;
+    flex-direction: row;
+    text-align: right;
+}
+
+.filebrowser.list-view .item .right .modified{
+    width: 10vw;
+}
+
+.filebrowser-context-menu {
+  background-color: #fff;
+  border: 1px solid #ccc;
+  padding: 8px 0;
+  z-index: 1000;
+  width: 200px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+  border-radius: 4px;
+  user-select: none;
+  font-family: Arial, sans-serif;
+  list-style: none;
+}
+
+.context-menu-section-title {
+  font-weight: bold;
+  font-size: 0.9rem;
+  color: #666;
+  padding: 6px 16px;
+  border-bottom: 1px solid #eee;
+  margin-top: 8px;
+  user-select: none;
+}
+
+.context-menu-section-title:first-child {
+  margin-top: 0;
+  border-top: none;
+}
+
+.context-menu-item {
+  padding: 8px 16px;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.context-menu-item:hover {
+  background-color: #f0f0f0;
+}
+
+.context-menu-item.disabled {
+  color: #999;
+  user-select: none;
+  cursor: not-allowed;
+}
